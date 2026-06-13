@@ -9,7 +9,9 @@
     "type": "git",
     "url": "https://github.com/johncampionjr/vite-plugin-vue-layouts"
   },
-  "bugs": "https://github.com/johncampionjr/vite-plugin-vue-layouts",
+  "bugs": {
+    "url": "https://github.com/johncampionjr/vite-plugin-vue-layouts/issues"
+  },
   "exports": {
     "./client": {
       "types": "./client.d.ts"
